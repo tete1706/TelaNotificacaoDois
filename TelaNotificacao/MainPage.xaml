@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<?xaml-comp compile="true" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TelaNotificacao.MainPage"
+             BackgroundColor="White"
+             Title="">
+
+    <HorizontalStackLayout Spacing="10" BackgroundColor="White">
+
+
+        <VerticalStackLayout WidthRequest="300" BackgroundColor="{StaticResource CorSecundaria}" Padding="20" Spacing="15">
+
+            <Label Text="LOCATEM" 
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource CorTexto}"/>
+
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                <Border WidthRequest="50" HeightRequest="50" Stroke="#BFBFBF" StrokeThickness="1" StrokeShape="Ellipse">
+                </Border>
+                <Label Text="Olá locatário/ locador"
+                       VerticalOptions="Center"
+                       FontSize="16"
+                       TextColor="{StaticResource CorTexto}"/>
+            </HorizontalStackLayout>
+
+            <BoxView HeightRequest="1" BackgroundColor="#B0B0B0"/>
+
+
+            <Label Text="Início" FontSize="16" TextColor="{StaticResource CorTexto}"/>
+            <Label Text="Carrinho" FontSize="16" TextColor="{StaticResource CorTexto}"/>
+            <Label Text="Agenda" FontSize="16" TextColor="{StaticResource CorTexto}"/>
+            <Label Text="Histórico" FontSize="16" TextColor="{StaticResource CorTexto}"/>
+            <Label Text="Notificações"
+                   FontSize="16"
+                   FontAttributes="Bold"
+                   BackgroundColor="#818181"
+                   TextColor="{StaticResource CorTexto}"
+                   Padding="5" />
+            <Label Text="Suporte" FontSize="16" TextColor="{StaticResource CorTexto}"/>
+
+        </VerticalStackLayout>
+
+        <ScrollView HorizontalOptions="Fill" VerticalOptions="Fill" Padding="0,0,80,0">
+
+            <ContentView WidthRequest="700" HorizontalOptions="Center">
+
+                <VerticalStackLayout Spacing="0" Padding="0">
+
+
+                    <Border BackgroundColor="{StaticResource CorPrimaria}"
+                            Stroke="{StaticResource CorTexto}"
+                            StrokeThickness="0"
+                            StrokeShape="RoundRectangle 10"
+                            Padding="15,15"
+                            Margin="20,10,-30,0">
+                        <Label Text="Notificações" Style="{StaticResource TitleStyle}" TextColor="{StaticResource CorTexto}" HorizontalOptions="Start"/>
+                    </Border>
+
+
+                    <HorizontalStackLayout Padding="30,10" HorizontalOptions="Fill" VerticalOptions="Center">
+                        <Label Text="Filtro: Hoje ⏷"
+                               HorizontalOptions="Start"
+                               FontSize="14"
+                               TextColor="{StaticResource CorTexto}" />
+                        <BoxView WidthRequest="510" />
+                        <Label Text="Limpar tudo"
+                               HorizontalOptions="End"
+                               FontSize="14"
+                               TextColor="Red" />
+                    </HorizontalStackLayout>
+
+                    <Border Margin="20,10,-30,0" Padding="15" Stroke="{StaticResource CorPrimaria}" StrokeThickness="1" StrokeShape="RoundRectangle 10" BackgroundColor="Transparent">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="Reserva Confirmada" Style="{StaticResource SubtitleStyle}" />
+                            <Label Text="Sua reserva foi confirmada." FontSize="15" TextColor="{StaticResource CorTexto}" />
+                            <Label Text="📅 02/10/2025 às 10:15" Style="{StaticResource SubtitleStyle}" />
+                            <Label Text="📋 Ver detalhes"
+                                   FontSize="14"
+                                   TextColor="{StaticResource CorTexto}"
+                                   HorizontalOptions="End"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border Margin="20,10,-30,0" Padding="15" Stroke="{StaticResource CorPrimaria}" StrokeThickness="1" StrokeShape="RoundRectangle 10" BackgroundColor="Transparent">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="Devolução Pendente" Style="{StaticResource SubtitleStyle}" />
+                            <Label Text="A devolução da Betoneira deve ser feita amanhã." FontSize="15" TextColor="{StaticResource CorTexto}" />
+                            <Label Text="🕔 30/09/2025 às 17:00" Style="{StaticResource SubtitleStyle}" />
+                            <HorizontalStackLayout HorizontalOptions="End" Spacing="10">
+                                <Label Text="🔁 Renovar" FontSize="14" TextColor="{StaticResource CorTexto}" />
+                                <Label Text="📋 Ver detalhes" FontSize="14" TextColor="{StaticResource CorTexto}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border Margin="20,10,-30,0" Padding="15" Stroke="{StaticResource CorPrimaria}" StrokeThickness="1" StrokeShape="RoundRectangle 10" BackgroundColor="Transparent">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="Entrega em Andamento" Style="{StaticResource SubtitleStyle}" />
+                            <Label Text="A Serra Circular Makita está a caminho." FontSize="15" TextColor="{StaticResource CorTexto}" />
+                            <Label Text="📦 Tempo estimado de chegada: Hoje às 15:00" Style="{StaticResource SubtitleStyle}" />
+                            <Label Text="📋 Ver detalhes" FontSize="14" TextColor="{StaticResource CorTexto}" HorizontalOptions="End"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+
+                    <HorizontalStackLayout HorizontalOptions="End" Spacing="10" Margin="0,20,0,20">
+                        <Label Text="&lt;" FontSize="16" TextColor="{StaticResource CorTexto}" />
+                        <Label Text="1" FontSize="16" FontAttributes="Bold" TextColor="{StaticResource CorPrimaria}" />
+                        <Label Text="," FontSize="16" TextColor="{StaticResource CorTexto}" />
+                        <Label Text="2" FontSize="16" TextColor="{StaticResource CorTexto}" />
+                        <Label Text="&gt;" FontSize="16" TextColor="{StaticResource CorTexto}" />
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+
+            </ContentView>
+        </ScrollView>
+    </HorizontalStackLayout>
+</ContentPage>
